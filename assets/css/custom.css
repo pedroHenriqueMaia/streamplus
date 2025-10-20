@@ -1,0 +1,20 @@
+/* Animações simples com CSS */
+.fade-in {
+  animation: fadeIn 0.8s ease-out both;
+}
+.bounce-btn {
+  transition: transform 0.3s ease;
+}
+.bounce-btn:hover {
+  transform: scale(1.05);
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
